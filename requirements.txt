@@ -2,3 +2,6 @@ openai
 python-dotenv
 langchain
 langchain-groq
+pydantic
+gspread
+google-auth
