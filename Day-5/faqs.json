@@ -1,0 +1,26 @@
+[
+    {
+        "question": "Where is Sathemmatalli Sea Foods located?",
+        "answer": "Sathemmatalli Sea Foods is located in Kumbhabhishekam, Kakinada, Andhra Pradesh."
+    },
+    {
+        "question": "Which languages does the business support?",
+        "answer": "The business information lists Telugu, English, and Hindi."
+    },
+    {
+        "question": "Is delivery available?",
+        "answer": "Delivery availability must be confirmed by the vendor."
+    },
+    {
+        "question": "What payment methods are accepted?",
+        "answer": "Payment methods must be confirmed by the vendor."
+    },
+    {
+        "question": "What are the working hours?",
+        "answer": "Working hours must be confirmed by the vendor."
+    },
+    {
+        "question": "Can an order be confirmed automatically?",
+        "answer": "Orders must be confirmed by the vendor."
+    }
+]

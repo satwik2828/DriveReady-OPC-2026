@@ -5,3 +5,4 @@ langchain-groq
 pydantic
 gspread
 google-auth
+chromadb
