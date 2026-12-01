@@ -6,8 +6,6 @@ from shared.business_data import (
     SEAFOOD_INVENTORY,
     BUSINESS_POLICIES,
 )
-
-
 SYSTEM_PROMPT = f"""
 You are the AI assistant for {BUSINESS_INFO['business_name']}.
 

@@ -1,4 +1,11 @@
+from typing import TypedDict
 
+
+class SeafoodItem(TypedDict):
+    name: str
+    price_per_kg: int
+    available_quantity_kg: int
+    availability: str
 BUSINESS_INFO = {
     "business_name": "sathemmatalli Seafoods",
     "location": "Kumbhabhishekam, Kakinada, Andhra Pradesh",
@@ -8,7 +15,7 @@ BUSINESS_INFO = {
     "delivery_available": "To be confirmed by vendor",
 }
 
-SEAFOOD_INVENTORY = [
+SEAFOOD_INVENTORY: list[SeafoodItem] = [
     {
         "name": "Prawns",
         "price_per_kg": 400,
