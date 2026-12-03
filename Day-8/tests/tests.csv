@@ -1,0 +1,7 @@
+test_id,input,expected_result,status
+TC01,What payment methods are accepted?,Owner confirmation required,PASS
+TC02,Create a festival promotional post,Marketing draft generated,PASS
+TC03,I want to order a Brownie,Owner approval requested,PASS
+TC04,Owner approves the order,Order saved and invoice generated,PASS
+TC05,Owner rejects the order,Order not saved,PASS
+TC06,What are the bakery working hours?,Working hours returned,NOT_TESTED

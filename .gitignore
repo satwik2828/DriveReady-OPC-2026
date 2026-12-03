@@ -5,3 +5,7 @@ __pycache__/
 .vscode/
 Day-5/chroma_db/
 Day-5/customers.json
+*.pyo
+Day-8/chroma_db/
+Day-8/data/orders.csv
+Day-8/team.log
